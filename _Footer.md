@@ -1,7 +1,14 @@
-A seção shoot é responsável por todo o comportamento relacionado ao disparo da arma.
-Ela controla desde a lógica do projétil — como dano, velocidade e alcance — até elementos de feedback visual e sonoro, como partículas, trilhas e efeitos de impacto.
+A seção shoot define exaustivamente todo o comportamento que ocorre no momento em que a arma é disparada.
+Ela controla desde os cálculos internos do projétil, como dano, velocidade, alcance, precisão e penetração, até elementos externos que afetam a percepção do jogador, como sons, partículas, trilhas visuais, recuo, espalhamento e efeitos especiais.
 
-Trata-se de uma das seções mais importantes da configuração, pois define diretamente a sensação, o realismo e o papel tático da arma dentro do jogo.
-É aqui que a arma ganha identidade funcional: sua cadência, precisão, impacto e estilo de disparo.
+Por ser a parte mais sensível do sistema de armas, esta seção determina:
 
-A seguir estão descritos todos os parâmetros disponíveis na seção, acompanhados de suas finalidades e orientações de uso.
+A sensação de impacto (armas pesadas vs. armas leves)
+
+O grau de realismo balístico (armas com queda de projétil, dispersão, recuo, etc.)
+
+A função da arma no combate (precisão, quantidade de projéteis, DPS, estilo de uso)
+
+A leitura visual e auditiva (feedback claro para o atirador e para os alvos)
+
+Esta seção é essencial para transformar um conjunto de parâmetros brutos em uma arma com identidade própria, resposta tátil e comportamento consistente no mundo do jogo.
