@@ -1,7 +1,7 @@
-> aa12:
->     item:
->         ignore_itemdata: true
-        type: 266
+aa12:
+    item:
+        ignore_itemdata: true
+        type: iron_hoe
         name: "&7Level.5 &bAA-12"
         lore:
             - "&8&lEscopeta nível 10"
